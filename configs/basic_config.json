@@ -1,0 +1,23 @@
+{
+  "mode": "formal",
+  "manifest_sha256": "21c82b76880a56fd940e83365eccd09a66ba74a26a8d6e8c5ffe626282febbdf",
+  "class_mapping_sha256": "824a8a2cde89544441cfb8bc1462df316c53c3511f476fabd66558da4cf2e5b4",
+  "seed": 42,
+  "batch_size": 32,
+  "epochs": 10,
+  "learning_rate": 0.001,
+  "image_size": 224,
+  "num_classes": 43,
+  "model": "BasicCNN",
+  "optimizer": "Adam",
+  "criterion": "CrossEntropyLoss",
+  "device_type": "cuda",
+  "num_workers": 0,
+  "train_images": 2385,
+  "validation_images": 447,
+  "data_release": {
+    "status": "human_reviewed_frozen",
+    "release_id": "plantseg_v7_reviewed_v2_f0057_20261128",
+    "record_sha256": "e8f8cd056627b5605329d873cccf12c47fabada336d4efabf78a4041825e6599"
+  }
+}

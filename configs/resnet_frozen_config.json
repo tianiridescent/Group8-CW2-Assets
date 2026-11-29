@@ -1,0 +1,54 @@
+{
+  "mode": "formal",
+  "manifest_sha256": "21c82b76880a56fd940e83365eccd09a66ba74a26a8d6e8c5ffe626282febbdf",
+  "class_mapping_sha256": "824a8a2cde89544441cfb8bc1462df316c53c3511f476fabd66558da4cf2e5b4",
+  "seed": 42,
+  "batch_size": 32,
+  "epochs": 10,
+  "learning_rate": 0.0003,
+  "image_size": 224,
+  "num_classes": 43,
+  "model": "ResNet18",
+  "optimizer": "Adam",
+  "criterion": "CrossEntropyLoss",
+  "device_type": "cuda",
+  "num_workers": 0,
+  "train_images": 2385,
+  "validation_images": 447,
+  "data_release": {
+    "status": "human_reviewed_frozen",
+    "release_id": "plantseg_v7_reviewed_v2_f0057_20261128",
+    "record_sha256": "e8f8cd056627b5605329d873cccf12c47fabada336d4efabf78a4041825e6599"
+  },
+  "strategy": "frozen",
+  "weights": "IMAGENET1K_V1",
+  "weights_source": "https://download.pytorch.org/models/resnet18-f37072fd.pth",
+  "weights_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+  "torchvision": "0.21.0+cu124",
+  "preprocessing": {
+    "resize": "letterbox",
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "batchnorm_running_stats": "frozen",
+  "backbone_learning_rate": null,
+  "trainable_parameters": 22059,
+  "initial_model_sha256": "a98f9d7bbfbb22599c4753dbaf0a8795c2ce4454b81f05855ba70da4b18a6815",
+  "implementation_sha256": {
+    "basic_cnn.py": "19036f749b3536910d00f111f4eacaaef75adaafeab5842f27eaa412f72bee96",
+    "evaluate.py": "458ef671232ba48c8816bb61fe8267eb35dc3d002598b5aeec685b98bb435566",
+    "model_preflight.py": "327253f32f522bc07c2acccb572bbf6f7bc153f4fd9b8d5682d9967e11831241",
+    "plantseg_data.py": "0d99805fd1b4abd296db5017cbaf5e0c5eab15472b2ad4e79e19c7d40f143e96",
+    "run_experiment.py": "250eb9d2a8f58f81f7cd724c15ac6892e557e6067191d8bacdbc2a7a3ae98f3f",
+    "train_basic_cnn.py": "08465257e8fdce9508b017eea24c0a588e62990f52f08752dd9b31faa5dc352e",
+    "train_resnet18.py": "647ed82fba51afb75b7b2aadd8878939e3d515a7b49430bf67dc88656a2c89b7"
+  }
+}
