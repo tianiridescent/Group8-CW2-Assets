@@ -6,7 +6,7 @@ This repository provides the model weights, training configurations and checksum
 
 ## Run the submitted Notebook
 
-- **Demo (default).** Open the submitted `.ipynb` in a fresh Google Colab CPU runtime, or in Kaggle with Internet access enabled. Keep `MODE = "demo"` and choose **Run all**. The notebook verifies and restores its embedded experiment bundle, downloads and checks the official PlantSeg archive (about 1.1 GB), and extracts the required RGB images. It reconstructs the recorded test metrics and report figures and tables, then downloads and verifies the fine-tuned checkpoint before running one RGB prediction. The default workflow requires no manual asset uploads or GitHub credentials.
+- **Demo (default).** Open the submitted `.ipynb` in a fresh Google Colab CPU runtime, or in Kaggle with Internet access enabled. Keep `MODE = "demo"` and choose **Run all**. The notebook verifies and restores its embedded experiment bundle, downloads and checks the official PlantSeg archive (about 1.1 GB), and extracts the required RGB images. It reconstructs the recorded test metrics and report figures and tables. It also downloads and verifies the fine-tuned checkpoint and runs single-image RGB inference. The default workflow requires no manual asset uploads or GitHub credentials.
 - **Full experiment.** In a GPU runtime, set `MODE = "full_experiment"` in the first code cell and choose **Run all**. Section 13 retrains the five models, selects checkpoints using validation Macro-F1, then evaluates them on the fixed test split. New outputs are stored separately from the recorded results.
 
 ## Checkpoints and training configurations
